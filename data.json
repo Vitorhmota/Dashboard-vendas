@@ -1,1817 +1,1817 @@
 {
   "kpis": {
-    "total_vendido": 150735.93,
+    "total_vendido": 147377.06,
     "num_vendas": 200,
-    "ticket_medio": 753.68
+    "ticket_medio": 736.89
   },
   "por_categoria": [
     {
-      "categoria": "Móveis",
-      "total": 55744.61
-    },
-    {
       "categoria": "Eletrônicos",
-      "total": 47726.49
+      "total": 62455.14
     },
     {
       "categoria": "Papelaria",
-      "total": 47264.83
+      "total": 46257.47
+    },
+    {
+      "categoria": "Móveis",
+      "total": 38664.45
     }
   ],
   "por_dia": [
     {
       "data": "2026-11-17",
-      "total": 2853.82
+      "total": 2411.23
     },
     {
       "data": "2026-11-18",
-      "total": 6627.36
+      "total": 7942.15
     },
     {
       "data": "2026-11-19",
-      "total": 3294.19
+      "total": 6655.86
     },
     {
       "data": "2026-11-20",
-      "total": 11187.62
+      "total": 3397.24
     },
     {
       "data": "2026-11-21",
-      "total": 3066.59
+      "total": 6691.51
     },
     {
       "data": "2026-11-22",
-      "total": 3338.53
+      "total": 1032.44
     },
     {
       "data": "2026-11-23",
-      "total": 3002.26
+      "total": 3417.33
     },
     {
       "data": "2026-11-24",
-      "total": 11435.93
+      "total": 5303.01
     },
     {
       "data": "2026-11-25",
-      "total": 8018.59
+      "total": 6717.91
     },
     {
       "data": "2026-11-26",
-      "total": 5269.38
+      "total": 4400.4
     },
     {
       "data": "2026-11-27",
-      "total": 5604.67
+      "total": 5360.26
     },
     {
       "data": "2026-11-28",
-      "total": 3359.66
+      "total": 10694.76
     },
     {
       "data": "2026-11-29",
-      "total": 3148.05
+      "total": 5663.87
     },
     {
       "data": "2026-11-30",
-      "total": 992.16
+      "total": 4340.62
     },
     {
       "data": "2026-12-01",
-      "total": 6144.93
+      "total": 5490.81
     },
     {
       "data": "2026-12-02",
-      "total": 5084.67
+      "total": 3822.98
     },
     {
       "data": "2026-12-03",
-      "total": 10563.53
+      "total": 1466.47
     },
     {
       "data": "2026-12-04",
-      "total": 2472.9
+      "total": 5363.59
     },
     {
       "data": "2026-12-05",
-      "total": 6345.76
+      "total": 2934.42
     },
     {
       "data": "2026-12-06",
-      "total": 6674.94
+      "total": 8377.44
     },
     {
       "data": "2026-12-07",
-      "total": 8520.35
+      "total": 9278.81
     },
     {
       "data": "2026-12-08",
-      "total": 972.9
+      "total": 2136.08
     },
     {
       "data": "2026-12-09",
-      "total": 4577.15
+      "total": 4406.16
     },
     {
       "data": "2026-12-10",
-      "total": 5714.34
+      "total": 5545.87
     },
     {
       "data": "2026-12-11",
-      "total": 1782.5
+      "total": 5178.95
     },
     {
       "data": "2026-12-12",
-      "total": 1084.76
+      "total": 5165.7
     },
     {
       "data": "2026-12-13",
-      "total": 4882.27
+      "total": 3480.97
     },
     {
       "data": "2026-12-14",
-      "total": 4538.5
+      "total": 3813.11
     },
     {
       "data": "2026-12-15",
-      "total": 7754.06
+      "total": 3669.52
     },
     {
       "data": "2026-12-16",
-      "total": 2423.56
+      "total": 3217.59
     }
   ],
   "ultimas_vendas": [
     {
       "data": "2026-12-16",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 591.75,
-      "quantidade": 5
-    },
-    {
-      "data": "2026-12-16",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 26.14,
-      "quantidade": 1
-    },
-    {
-      "data": "2026-12-16",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1055.58,
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 245.07,
       "quantidade": 3
     },
     {
       "data": "2026-12-16",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 257.25,
-      "quantidade": 1
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 900.44,
+      "quantidade": 4
     },
     {
       "data": "2026-12-16",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 492.84,
-      "quantidade": 2
+      "valor": 1440.56,
+      "quantidade": 4
     },
     {
-      "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 274.62,
-      "quantidade": 1
-    },
-    {
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 241.9,
-      "quantidade": 1
-    },
-    {
-      "data": "2026-12-15",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 1194.2,
+      "valor": 631.52,
       "quantidade": 4
     },
     {
       "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 189.59,
-      "quantidade": 1
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 67.48,
+      "quantidade": 2
     },
     {
       "data": "2026-12-15",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 1078.75,
+      "valor": 875.36,
+      "quantidade": 4
+    },
+    {
+      "data": "2026-12-15",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 357.87,
+      "quantidade": 3
+    },
+    {
+      "data": "2026-12-15",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1718.16,
+      "quantidade": 4
+    },
+    {
+      "data": "2026-12-15",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 650.65,
       "quantidade": 5
+    },
+    {
+      "data": "2026-12-14",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 74.68,
+      "quantidade": 1
     }
   ],
   "todas_vendas": [
     {
-      "id": 152,
+      "id": 166,
       "data": "2026-12-16",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 591.75,
-      "quantidade": 5
-    },
-    {
-      "id": 101,
-      "data": "2026-12-16",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 26.14,
-      "quantidade": 1
-    },
-    {
-      "id": 68,
-      "data": "2026-12-16",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1055.58,
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 245.07,
       "quantidade": 3
     },
     {
-      "id": 44,
+      "id": 136,
       "data": "2026-12-16",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 257.25,
-      "quantidade": 1
-    },
-    {
-      "id": 1,
-      "data": "2026-12-16",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 492.84,
-      "quantidade": 2
-    },
-    {
-      "id": 200,
-      "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 274.62,
-      "quantidade": 1
-    },
-    {
-      "id": 151,
-      "data": "2026-12-15",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 241.9,
-      "quantidade": 1
-    },
-    {
-      "id": 124,
-      "data": "2026-12-15",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 1194.2,
+      "valor": 900.44,
       "quantidade": 4
     },
     {
-      "id": 123,
-      "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 189.59,
-      "quantidade": 1
+      "id": 108,
+      "data": "2026-12-16",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1440.56,
+      "quantidade": 4
     },
     {
-      "id": 102,
+      "id": 95,
+      "data": "2026-12-16",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 631.52,
+      "quantidade": 4
+    },
+    {
+      "id": 174,
+      "data": "2026-12-15",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 67.48,
+      "quantidade": 2
+    },
+    {
+      "id": 152,
       "data": "2026-12-15",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 1078.75,
-      "quantidade": 5
+      "valor": 875.36,
+      "quantidade": 4
     },
     {
-      "id": 90,
+      "id": 98,
       "data": "2026-12-15",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 340.45,
-      "quantidade": 1
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 357.87,
+      "quantidade": 3
+    },
+    {
+      "id": 76,
+      "data": "2026-12-15",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1718.16,
+      "quantidade": 4
     },
     {
       "id": 58,
       "data": "2026-12-15",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 1333.9499999999998,
-      "quantidade": 3
-    },
-    {
-      "id": 51,
-      "data": "2026-12-15",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 1563.72,
-      "quantidade": 4
-    },
-    {
-      "id": 41,
-      "data": "2026-12-15",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 289.0,
-      "quantidade": 4
-    },
-    {
-      "id": 32,
-      "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 353.64,
-      "quantidade": 1
-    },
-    {
-      "id": 21,
-      "data": "2026-12-15",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 776.04,
-      "quantidade": 2
-    },
-    {
-      "id": 11,
-      "data": "2026-12-15",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 118.2,
-      "quantidade": 4
-    },
-    {
-      "id": 81,
-      "data": "2026-12-14",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 351.89,
-      "quantidade": 1
-    },
-    {
-      "id": 48,
-      "data": "2026-12-14",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 2143.5499999999997,
+      "valor": 650.65,
       "quantidade": 5
     },
     {
-      "id": 31,
-      "data": "2026-12-14",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 692.56,
-      "quantidade": 4
-    },
-    {
-      "id": 3,
+      "id": 190,
       "data": "2026-12-14",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 1350.5,
-      "quantidade": 5
+      "valor": 74.68,
+      "quantidade": 1
     },
     {
       "id": 177,
-      "data": "2026-12-13",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 533.7,
-      "quantidade": 2
-    },
-    {
-      "id": 163,
-      "data": "2026-12-13",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 552.7,
-      "quantidade": 2
-    },
-    {
-      "id": 77,
-      "data": "2026-12-13",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 2448.75,
-      "quantidade": 5
-    },
-    {
-      "id": 59,
-      "data": "2026-12-13",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 351.37,
-      "quantidade": 1
-    },
-    {
-      "id": 39,
-      "data": "2026-12-13",
+      "data": "2026-12-14",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 995.75,
+      "valor": 1317.15,
       "quantidade": 5
-    },
-    {
-      "id": 122,
-      "data": "2026-12-12",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 211.45,
-      "quantidade": 1
-    },
-    {
-      "id": 118,
-      "data": "2026-12-12",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 390.31,
-      "quantidade": 1
-    },
-    {
-      "id": 19,
-      "data": "2026-12-12",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 483.0,
-      "quantidade": 3
-    },
-    {
-      "id": 181,
-      "data": "2026-12-11",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 75.14,
-      "quantidade": 1
     },
     {
       "id": 169,
-      "data": "2026-12-11",
-      "produto": "Caderno",
+      "data": "2026-12-14",
+      "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 431.28,
-      "quantidade": 3
+      "valor": 153.66,
+      "quantidade": 2
     },
     {
-      "id": 112,
-      "data": "2026-12-11",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 1276.08,
-      "quantidade": 4
-    },
-    {
-      "id": 198,
-      "data": "2026-12-10",
-      "produto": "Cadeira",
+      "id": 153,
+      "data": "2026-12-14",
+      "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 443.84,
+      "valor": 176.36,
       "quantidade": 1
     },
     {
-      "id": 183,
-      "data": "2026-12-10",
+      "id": 144,
+      "data": "2026-12-14",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 1192.8,
+      "valor": 272.0,
       "quantidade": 5
     },
     {
-      "id": 150,
-      "data": "2026-12-10",
+      "id": 120,
+      "data": "2026-12-14",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 1621.1000000000001,
+      "quantidade": 5
+    },
+    {
+      "id": 90,
+      "data": "2026-12-14",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 198.16,
+      "quantidade": 4
+    },
+    {
+      "id": 189,
+      "data": "2026-12-13",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 1652.56,
-      "quantidade": 4
+      "valor": 450.06,
+      "quantidade": 1
+    },
+    {
+      "id": 181,
+      "data": "2026-12-13",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 434.97,
+      "quantidade": 1
+    },
+    {
+      "id": 155,
+      "data": "2026-12-13",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 385.39,
+      "quantidade": 1
     },
     {
       "id": 135,
-      "data": "2026-12-10",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 309.83,
-      "quantidade": 1
-    },
-    {
-      "id": 107,
-      "data": "2026-12-10",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 391.16,
-      "quantidade": 4
-    },
-    {
-      "id": 75,
-      "data": "2026-12-10",
+      "data": "2026-12-13",
       "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 251.76,
-      "quantidade": 3
-    },
-    {
-      "id": 49,
-      "data": "2026-12-10",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 718.84,
-      "quantidade": 4
-    },
-    {
-      "id": 12,
-      "data": "2026-12-10",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 244.84,
-      "quantidade": 1
-    },
-    {
-      "id": 5,
-      "data": "2026-12-10",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 508.71,
-      "quantidade": 3
-    },
-    {
-      "id": 196,
-      "data": "2026-12-09",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 110.66,
-      "quantidade": 1
-    },
-    {
-      "id": 180,
-      "data": "2026-12-09",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 87.05,
+      "valor": 2210.55,
       "quantidade": 5
     },
     {
-      "id": 170,
-      "data": "2026-12-09",
+      "id": 167,
+      "data": "2026-12-12",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 1726.2,
-      "quantidade": 5
-    },
-    {
-      "id": 161,
-      "data": "2026-12-09",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 416.96,
-      "quantidade": 2
-    },
-    {
-      "id": 154,
-      "data": "2026-12-09",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 91.56,
-      "quantidade": 1
-    },
-    {
-      "id": 95,
-      "data": "2026-12-09",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 897.32,
+      "valor": 1219.48,
       "quantidade": 4
-    },
-    {
-      "id": 74,
-      "data": "2026-12-09",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 299.92,
-      "quantidade": 1
-    },
-    {
-      "id": 64,
-      "data": "2026-12-09",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 947.48,
-      "quantidade": 2
-    },
-    {
-      "id": 172,
-      "data": "2026-12-08",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 541.68,
-      "quantidade": 2
     },
     {
       "id": 147,
-      "data": "2026-12-08",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 257.98,
-      "quantidade": 1
-    },
-    {
-      "id": 65,
-      "data": "2026-12-08",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 173.24,
-      "quantidade": 2
-    },
-    {
-      "id": 192,
-      "data": "2026-12-07",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1645.32,
-      "quantidade": 4
-    },
-    {
-      "id": 162,
-      "data": "2026-12-07",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 837.81,
-      "quantidade": 3
-    },
-    {
-      "id": 145,
-      "data": "2026-12-07",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 172.89000000000001,
-      "quantidade": 3
-    },
-    {
-      "id": 128,
-      "data": "2026-12-07",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 297.69,
-      "quantidade": 1
-    },
-    {
-      "id": 116,
-      "data": "2026-12-07",
+      "data": "2026-12-12",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 497.09,
-      "quantidade": 1
-    },
-    {
-      "id": 35,
-      "data": "2026-12-07",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 2135.25,
-      "quantidade": 5
-    },
-    {
-      "id": 28,
-      "data": "2026-12-07",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 939.42,
+      "valor": 160.6,
       "quantidade": 2
     },
     {
-      "id": 25,
-      "data": "2026-12-07",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 1994.88,
+      "id": 114,
+      "data": "2026-12-12",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1048.48,
       "quantidade": 4
+    },
+    {
+      "id": 84,
+      "data": "2026-12-12",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 316.32,
+      "quantidade": 1
+    },
+    {
+      "id": 77,
+      "data": "2026-12-12",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 1293.12,
+      "quantidade": 4
+    },
+    {
+      "id": 64,
+      "data": "2026-12-12",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 364.77,
+      "quantidade": 1
+    },
+    {
+      "id": 36,
+      "data": "2026-12-12",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 350.35,
+      "quantidade": 1
+    },
+    {
+      "id": 10,
+      "data": "2026-12-12",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 412.58,
+      "quantidade": 1
     },
     {
       "id": 186,
-      "data": "2026-12-06",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 2013.8,
-      "quantidade": 5
-    },
-    {
-      "id": 159,
-      "data": "2026-12-06",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 1783.36,
-      "quantidade": 4
-    },
-    {
-      "id": 132,
-      "data": "2026-12-06",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 720.05,
-      "quantidade": 5
-    },
-    {
-      "id": 125,
-      "data": "2026-12-06",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 730.11,
-      "quantidade": 3
-    },
-    {
-      "id": 97,
-      "data": "2026-12-06",
-      "produto": "Cadeira",
+      "data": "2026-12-11",
+      "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 411.0,
-      "quantidade": 4
-    },
-    {
-      "id": 86,
-      "data": "2026-12-06",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 973.26,
-      "quantidade": 2
-    },
-    {
-      "id": 43,
-      "data": "2026-12-06",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 43.36,
-      "quantidade": 1
-    },
-    {
-      "id": 197,
-      "data": "2026-12-05",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 393.29999999999995,
-      "quantidade": 5
-    },
-    {
-      "id": 184,
-      "data": "2026-12-05",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 1137.81,
+      "valor": 1068.69,
       "quantidade": 3
     },
     {
       "id": 156,
-      "data": "2026-12-05",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 1855.44,
+      "data": "2026-12-11",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 1015.16,
       "quantidade": 4
+    },
+    {
+      "id": 151,
+      "data": "2026-12-11",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 2481.4500000000003,
+      "quantidade": 5
     },
     {
       "id": 91,
-      "data": "2026-12-05",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1152.57,
-      "quantidade": 3
-    },
-    {
-      "id": 89,
-      "data": "2026-12-05",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 242.85,
+      "data": "2026-12-11",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 613.65,
       "quantidade": 5
     },
     {
-      "id": 14,
-      "data": "2026-12-05",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1481.79,
-      "quantidade": 3
+      "id": 132,
+      "data": "2026-12-10",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 2434.55,
+      "quantidade": 5
     },
     {
-      "id": 8,
-      "data": "2026-12-05",
+      "id": 103,
+      "data": "2026-12-10",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 82.0,
-      "quantidade": 2
-    },
-    {
-      "id": 190,
-      "data": "2026-12-04",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 521.72,
-      "quantidade": 2
-    },
-    {
-      "id": 36,
-      "data": "2026-12-04",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 331.87,
+      "valor": 309.77,
       "quantidade": 1
     },
     {
-      "id": 33,
-      "data": "2026-12-04",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1322.04,
+      "id": 69,
+      "data": "2026-12-10",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 839.8499999999999,
+      "quantidade": 3
+    },
+    {
+      "id": 7,
+      "data": "2026-12-10",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 296.66,
+      "quantidade": 2
+    },
+    {
+      "id": 5,
+      "data": "2026-12-10",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1665.04,
       "quantidade": 4
     },
     {
-      "id": 16,
-      "data": "2026-12-04",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 297.27,
-      "quantidade": 1
+      "id": 180,
+      "data": "2026-12-09",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 384.68,
+      "quantidade": 2
     },
     {
-      "id": 173,
-      "data": "2026-12-03",
+      "id": 162,
+      "data": "2026-12-09",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 182.47,
+      "valor": 890.34,
+      "quantidade": 2
+    },
+    {
+      "id": 129,
+      "data": "2026-12-09",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 474.12,
       "quantidade": 1
     },
     {
-      "id": 164,
-      "data": "2026-12-03",
+      "id": 127,
+      "data": "2026-12-09",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 1303.6000000000001,
-      "quantidade": 5
+      "valor": 1171.44,
+      "quantidade": 3
     },
     {
-      "id": 148,
-      "data": "2026-12-03",
+      "id": 106,
+      "data": "2026-12-09",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 320.35,
-      "quantidade": 1
+      "valor": 385.72,
+      "quantidade": 4
     },
     {
-      "id": 134,
-      "data": "2026-12-03",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 486.07,
-      "quantidade": 1
-    },
-    {
-      "id": 119,
-      "data": "2026-12-03",
+      "id": 82,
+      "data": "2026-12-09",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 852.52,
+      "valor": 88.58,
+      "quantidade": 1
+    },
+    {
+      "id": 71,
+      "data": "2026-12-09",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 386.54,
+      "quantidade": 2
+    },
+    {
+      "id": 21,
+      "data": "2026-12-09",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 14.78,
+      "quantidade": 1
+    },
+    {
+      "id": 16,
+      "data": "2026-12-09",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 609.96,
+      "quantidade": 4
+    },
+    {
+      "id": 170,
+      "data": "2026-12-08",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 223.44,
       "quantidade": 4
     },
     {
       "id": 113,
-      "data": "2026-12-03",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 443.68,
-      "quantidade": 4
+      "data": "2026-12-08",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 293.86,
+      "quantidade": 1
     },
     {
-      "id": 104,
-      "data": "2026-12-03",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 543.8,
-      "quantidade": 4
-    },
-    {
-      "id": 100,
-      "data": "2026-12-03",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1818.56,
-      "quantidade": 4
+      "id": 109,
+      "data": "2026-12-08",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 306.94,
+      "quantidade": 2
     },
     {
       "id": 93,
-      "data": "2026-12-03",
-      "produto": "Caderno",
+      "data": "2026-12-08",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1311.84,
+      "quantidade": 4
+    },
+    {
+      "id": 187,
+      "data": "2026-12-07",
+      "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 1779.8,
+      "valor": 1175.15,
       "quantidade": 5
     },
     {
-      "id": 83,
-      "data": "2026-12-03",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 837.58,
-      "quantidade": 2
-    },
-    {
-      "id": 62,
-      "data": "2026-12-03",
+      "id": 165,
+      "data": "2026-12-07",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 560.16,
+      "valor": 927.3000000000001,
       "quantidade": 3
     },
     {
-      "id": 61,
-      "data": "2026-12-03",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 271.46,
-      "quantidade": 2
-    },
-    {
-      "id": 23,
-      "data": "2026-12-03",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 680.65,
+      "id": 115,
+      "data": "2026-12-07",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1982.75,
       "quantidade": 5
     },
     {
-      "id": 22,
-      "data": "2026-12-03",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 314.14,
-      "quantidade": 1
-    },
-    {
-      "id": 2,
-      "data": "2026-12-03",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 168.69,
-      "quantidade": 1
-    },
-    {
-      "id": 199,
-      "data": "2026-12-02",
+      "id": 81,
+      "data": "2026-12-07",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 162.45000000000002,
+      "valor": 1678.45,
       "quantidade": 5
     },
     {
-      "id": 191,
-      "data": "2026-12-02",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1433.3000000000002,
-      "quantidade": 5
-    },
-    {
-      "id": 158,
-      "data": "2026-12-02",
-      "produto": "Caneta",
+      "id": 68,
+      "data": "2026-12-07",
+      "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 86.42,
-      "quantidade": 2
-    },
-    {
-      "id": 84,
-      "data": "2026-12-02",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 427.40000000000003,
-      "quantidade": 5
-    },
-    {
-      "id": 82,
-      "data": "2026-12-02",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 131.22,
-      "quantidade": 1
-    },
-    {
-      "id": 60,
-      "data": "2026-12-02",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 315.1,
+      "valor": 2290.5,
       "quantidade": 5
     },
     {
       "id": 40,
-      "data": "2026-12-02",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 971.8799999999999,
-      "quantidade": 3
-    },
-    {
-      "id": 30,
-      "data": "2026-12-02",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 147.82,
-      "quantidade": 2
-    },
-    {
-      "id": 20,
-      "data": "2026-12-02",
+      "data": "2026-12-07",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 1409.08,
-      "quantidade": 4
-    },
-    {
-      "id": 130,
-      "data": "2026-12-01",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 575.0,
+      "valor": 498.5,
       "quantidade": 5
     },
     {
-      "id": 127,
-      "data": "2026-12-01",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1988.28,
+      "id": 29,
+      "data": "2026-12-07",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 54.76,
       "quantidade": 4
     },
     {
-      "id": 115,
-      "data": "2026-12-01",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 456.68,
-      "quantidade": 2
-    },
-    {
-      "id": 98,
-      "data": "2026-12-01",
+      "id": 23,
+      "data": "2026-12-07",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 435.22,
-      "quantidade": 1
-    },
-    {
-      "id": 63,
-      "data": "2026-12-01",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 160.77,
-      "quantidade": 1
-    },
-    {
-      "id": 54,
-      "data": "2026-12-01",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 413.2,
-      "quantidade": 1
-    },
-    {
-      "id": 53,
-      "data": "2026-12-01",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 258.93,
+      "valor": 671.4000000000001,
       "quantidade": 3
     },
     {
-      "id": 38,
-      "data": "2026-12-01",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 826.4499999999999,
-      "quantidade": 5
+      "id": 188,
+      "data": "2026-12-06",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 554.64,
+      "quantidade": 2
     },
     {
-      "id": 4,
-      "data": "2026-12-01",
-      "produto": "Notebook",
+      "id": 143,
+      "data": "2026-12-06",
+      "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 1030.4,
-      "quantidade": 4
+      "valor": 179.68,
+      "quantidade": 1
+    },
+    {
+      "id": 104,
+      "data": "2026-12-06",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 2207.1,
+      "quantidade": 5
     },
     {
       "id": 78,
-      "data": "2026-11-30",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 992.16,
-      "quantidade": 2
-    },
-    {
-      "id": 193,
-      "data": "2026-11-29",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 306.62,
-      "quantidade": 2
-    },
-    {
-      "id": 144,
-      "data": "2026-11-29",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1233.81,
-      "quantidade": 3
-    },
-    {
-      "id": 120,
-      "data": "2026-11-29",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 526.29,
-      "quantidade": 3
-    },
-    {
-      "id": 108,
-      "data": "2026-11-29",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 371.17,
-      "quantidade": 1
-    },
-    {
-      "id": 92,
-      "data": "2026-11-29",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 710.16,
-      "quantidade": 3
-    },
-    {
-      "id": 146,
-      "data": "2026-11-28",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 705.68,
-      "quantidade": 4
-    },
-    {
-      "id": 136,
-      "data": "2026-11-28",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 676.4,
-      "quantidade": 5
-    },
-    {
-      "id": 96,
-      "data": "2026-11-28",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 320.5,
-      "quantidade": 2
-    },
-    {
-      "id": 76,
-      "data": "2026-11-28",
+      "data": "2026-12-06",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 105.68,
-      "quantidade": 1
-    },
-    {
-      "id": 72,
-      "data": "2026-11-28",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 581.64,
+      "valor": 1331.8,
       "quantidade": 4
     },
     {
       "id": 55,
-      "data": "2026-11-28",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 119.64000000000001,
-      "quantidade": 3
-    },
-    {
-      "id": 46,
-      "data": "2026-11-28",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 669.98,
-      "quantidade": 2
-    },
-    {
-      "id": 42,
-      "data": "2026-11-28",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 180.14,
-      "quantidade": 2
-    },
-    {
-      "id": 166,
-      "data": "2026-11-27",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 659.46,
-      "quantidade": 2
-    },
-    {
-      "id": 160,
-      "data": "2026-11-27",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 632.5,
-      "quantidade": 5
-    },
-    {
-      "id": 149,
-      "data": "2026-11-27",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 170.15,
-      "quantidade": 1
-    },
-    {
-      "id": 139,
-      "data": "2026-11-27",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 498.57,
-      "quantidade": 1
-    },
-    {
-      "id": 87,
-      "data": "2026-11-27",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 1914.35,
-      "quantidade": 5
-    },
-    {
-      "id": 71,
-      "data": "2026-11-27",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 456.69,
-      "quantidade": 1
-    },
-    {
-      "id": 66,
-      "data": "2026-11-27",
+      "data": "2026-12-06",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 1272.95,
+      "valor": 1610.4499999999998,
       "quantidade": 5
     },
     {
-      "id": 179,
-      "data": "2026-11-26",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 1126.41,
-      "quantidade": 3
-    },
-    {
-      "id": 175,
-      "data": "2026-11-26",
+      "id": 26,
+      "data": "2026-12-06",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 1921.2,
-      "quantidade": 4
+      "valor": 2076.55,
+      "quantidade": 5
     },
     {
-      "id": 167,
-      "data": "2026-11-26",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 98.2,
+      "id": 1,
+      "data": "2026-12-06",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 417.22,
+      "quantidade": 2
+    },
+    {
+      "id": 197,
+      "data": "2026-12-05",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 75.48,
       "quantidade": 2
     },
     {
       "id": 131,
-      "data": "2026-11-26",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1384.35,
-      "quantidade": 3
-    },
-    {
-      "id": 111,
-      "data": "2026-11-26",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 373.58,
-      "quantidade": 1
-    },
-    {
-      "id": 70,
-      "data": "2026-11-26",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 157.59,
-      "quantidade": 3
-    },
-    {
-      "id": 34,
-      "data": "2026-11-26",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 208.05,
-      "quantidade": 1
-    },
-    {
-      "id": 185,
-      "data": "2026-11-25",
+      "data": "2026-12-05",
       "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 845.32,
+      "valor": 33.39,
+      "quantidade": 3
+    },
+    {
+      "id": 117,
+      "data": "2026-12-05",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 748.25,
+      "quantidade": 5
+    },
+    {
+      "id": 57,
+      "data": "2026-12-05",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 2077.2999999999997,
+      "quantidade": 5
+    },
+    {
+      "id": 199,
+      "data": "2026-12-04",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1150.98,
+      "quantidade": 3
+    },
+    {
+      "id": 146,
+      "data": "2026-12-04",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 514.38,
       "quantidade": 2
     },
     {
-      "id": 182,
-      "data": "2026-11-25",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 276.25,
-      "quantidade": 5
-    },
-    {
-      "id": 174,
-      "data": "2026-11-25",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 1983.55,
-      "quantidade": 5
-    },
-    {
-      "id": 121,
-      "data": "2026-11-25",
+      "id": 118,
+      "data": "2026-12-04",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 528.56,
+      "valor": 136.75,
+      "quantidade": 5
+    },
+    {
+      "id": 74,
+      "data": "2026-12-04",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 275.68,
       "quantidade": 4
     },
     {
-      "id": 109,
-      "data": "2026-11-25",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 748.7,
-      "quantidade": 5
-    },
-    {
-      "id": 88,
-      "data": "2026-11-25",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 1910.3999999999999,
-      "quantidade": 5
-    },
-    {
-      "id": 67,
-      "data": "2026-11-25",
+      "id": 66,
+      "data": "2026-12-04",
       "produto": "Mouse",
       "categoria": "Eletrônicos",
-      "valor": 69.86,
-      "quantidade": 1
+      "valor": 1697.4,
+      "quantidade": 4
     },
     {
-      "id": 17,
-      "data": "2026-11-25",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 150.66,
-      "quantidade": 1
+      "id": 32,
+      "data": "2026-12-04",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1588.4,
+      "quantidade": 5
     },
     {
-      "id": 15,
-      "data": "2026-11-25",
+      "id": 175,
+      "data": "2026-12-03",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 1164.15,
+      "valor": 191.8,
+      "quantidade": 5
+    },
+    {
+      "id": 149,
+      "data": "2026-12-03",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 274.69,
+      "quantidade": 1
+    },
+    {
+      "id": 139,
+      "data": "2026-12-03",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 48.5,
+      "quantidade": 2
+    },
+    {
+      "id": 19,
+      "data": "2026-12-03",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 951.48,
+      "quantidade": 4
+    },
+    {
+      "id": 160,
+      "data": "2026-12-02",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 206.12,
+      "quantidade": 1
+    },
+    {
+      "id": 99,
+      "data": "2026-12-02",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 585.5999999999999,
       "quantidade": 3
     },
     {
-      "id": 10,
-      "data": "2026-11-25",
-      "produto": "Cadeira",
+      "id": 27,
+      "data": "2026-12-02",
+      "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 341.14,
-      "quantidade": 1
-    },
-    {
-      "id": 194,
-      "data": "2026-11-24",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 633.28,
-      "quantidade": 4
-    },
-    {
-      "id": 178,
-      "data": "2026-11-24",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 825.8499999999999,
+      "valor": 1550.1,
       "quantidade": 5
     },
     {
+      "id": 9,
+      "data": "2026-12-02",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1481.16,
+      "quantidade": 3
+    },
+    {
+      "id": 182,
+      "data": "2026-12-01",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 671.72,
+      "quantidade": 2
+    },
+    {
+      "id": 178,
+      "data": "2026-12-01",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 309.64,
+      "quantidade": 2
+    },
+    {
+      "id": 168,
+      "data": "2026-12-01",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 414.86,
+      "quantidade": 1
+    },
+    {
+      "id": 158,
+      "data": "2026-12-01",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 59.3,
+      "quantidade": 5
+    },
+    {
+      "id": 122,
+      "data": "2026-12-01",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 415.18,
+      "quantidade": 1
+    },
+    {
+      "id": 111,
+      "data": "2026-12-01",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 778.9,
+      "quantidade": 5
+    },
+    {
+      "id": 80,
+      "data": "2026-12-01",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 2070.65,
+      "quantidade": 5
+    },
+    {
+      "id": 50,
+      "data": "2026-12-01",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 28.36,
+      "quantidade": 2
+    },
+    {
+      "id": 42,
+      "data": "2026-12-01",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 742.2,
+      "quantidade": 5
+    },
+    {
+      "id": 198,
+      "data": "2026-11-30",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 410.48,
+      "quantidade": 4
+    },
+    {
+      "id": 126,
+      "data": "2026-11-30",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1910.3,
+      "quantidade": 5
+    },
+    {
+      "id": 53,
+      "data": "2026-11-30",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 361.25,
+      "quantidade": 1
+    },
+    {
+      "id": 48,
+      "data": "2026-11-30",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1167.99,
+      "quantidade": 3
+    },
+    {
+      "id": 45,
+      "data": "2026-11-30",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 490.6,
+      "quantidade": 2
+    },
+    {
+      "id": 121,
+      "data": "2026-11-29",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 628.15,
+      "quantidade": 5
+    },
+    {
+      "id": 110,
+      "data": "2026-11-29",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1012.0,
+      "quantidade": 4
+    },
+    {
+      "id": 102,
+      "data": "2026-11-29",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 169.08,
+      "quantidade": 4
+    },
+    {
+      "id": 96,
+      "data": "2026-11-29",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 234.31,
+      "quantidade": 1
+    },
+    {
+      "id": 79,
+      "data": "2026-11-29",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 165.21,
+      "quantidade": 3
+    },
+    {
+      "id": 72,
+      "data": "2026-11-29",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 1096.85,
+      "quantidade": 5
+    },
+    {
+      "id": 60,
+      "data": "2026-11-29",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 215.1,
+      "quantidade": 1
+    },
+    {
+      "id": 54,
+      "data": "2026-11-29",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 541.9,
+      "quantidade": 2
+    },
+    {
+      "id": 51,
+      "data": "2026-11-29",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 804.4,
+      "quantidade": 4
+    },
+    {
+      "id": 28,
+      "data": "2026-11-29",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 422.91,
+      "quantidade": 1
+    },
+    {
+      "id": 11,
+      "data": "2026-11-29",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 373.96,
+      "quantidade": 2
+    },
+    {
+      "id": 185,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 632.66,
+      "quantidade": 2
+    },
+    {
+      "id": 173,
+      "data": "2026-11-28",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 415.57,
+      "quantidade": 1
+    },
+    {
+      "id": 163,
+      "data": "2026-11-28",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 965.28,
+      "quantidade": 2
+    },
+    {
+      "id": 124,
+      "data": "2026-11-28",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 2419.25,
+      "quantidade": 5
+    },
+    {
+      "id": 92,
+      "data": "2026-11-28",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 128.92,
+      "quantidade": 2
+    },
+    {
+      "id": 86,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 588.4,
+      "quantidade": 2
+    },
+    {
+      "id": 67,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 2223.2,
+      "quantidade": 5
+    },
+    {
+      "id": 59,
+      "data": "2026-11-28",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 479.82,
+      "quantidade": 3
+    },
+    {
+      "id": 38,
+      "data": "2026-11-28",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 177.66,
+      "quantidade": 3
+    },
+    {
+      "id": 35,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 95.06,
+      "quantidade": 1
+    },
+    {
+      "id": 14,
+      "data": "2026-11-28",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 748.9499999999999,
+      "quantidade": 5
+    },
+    {
+      "id": 12,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1432.4,
+      "quantidade": 4
+    },
+    {
+      "id": 4,
+      "data": "2026-11-28",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 387.59,
+      "quantidade": 1
+    },
+    {
       "id": 176,
+      "data": "2026-11-27",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 882.24,
+      "quantidade": 3
+    },
+    {
+      "id": 137,
+      "data": "2026-11-27",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1480.1,
+      "quantidade": 5
+    },
+    {
+      "id": 130,
+      "data": "2026-11-27",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 291.9,
+      "quantidade": 3
+    },
+    {
+      "id": 94,
+      "data": "2026-11-27",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 212.82,
+      "quantidade": 3
+    },
+    {
+      "id": 46,
+      "data": "2026-11-27",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 2272.2,
+      "quantidade": 5
+    },
+    {
+      "id": 34,
+      "data": "2026-11-27",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 221.0,
+      "quantidade": 4
+    },
+    {
+      "id": 196,
+      "data": "2026-11-26",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 653.52,
+      "quantidade": 2
+    },
+    {
+      "id": 164,
+      "data": "2026-11-26",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 627.0600000000001,
+      "quantidade": 3
+    },
+    {
+      "id": 133,
+      "data": "2026-11-26",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 421.18,
+      "quantidade": 1
+    },
+    {
+      "id": 123,
+      "data": "2026-11-26",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 37.65,
+      "quantidade": 1
+    },
+    {
+      "id": 25,
+      "data": "2026-11-26",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 1356.9,
+      "quantidade": 3
+    },
+    {
+      "id": 17,
+      "data": "2026-11-26",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 765.96,
+      "quantidade": 2
+    },
+    {
+      "id": 15,
+      "data": "2026-11-26",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 282.31,
+      "quantidade": 1
+    },
+    {
+      "id": 13,
+      "data": "2026-11-26",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 255.82,
+      "quantidade": 2
+    },
+    {
+      "id": 138,
+      "data": "2026-11-25",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 360.69,
+      "quantidade": 3
+    },
+    {
+      "id": 128,
+      "data": "2026-11-25",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 364.8,
+      "quantidade": 2
+    },
+    {
+      "id": 107,
+      "data": "2026-11-25",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1059.85,
+      "quantidade": 5
+    },
+    {
+      "id": 65,
+      "data": "2026-11-25",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 827.74,
+      "quantidade": 2
+    },
+    {
+      "id": 56,
+      "data": "2026-11-25",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1383.55,
+      "quantidade": 5
+    },
+    {
+      "id": 33,
+      "data": "2026-11-25",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 924.8,
+      "quantidade": 4
+    },
+    {
+      "id": 30,
+      "data": "2026-11-25",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1796.48,
+      "quantidade": 4
+    },
+    {
+      "id": 191,
       "data": "2026-11-24",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 345.39,
+      "valor": 295.94,
       "quantidade": 1
+    },
+    {
+      "id": 171,
+      "data": "2026-11-24",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 520.96,
+      "quantidade": 2
+    },
+    {
+      "id": 159,
+      "data": "2026-11-24",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1222.08,
+      "quantidade": 3
+    },
+    {
+      "id": 145,
+      "data": "2026-11-24",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1414.53,
+      "quantidade": 3
     },
     {
       "id": 141,
       "data": "2026-11-24",
       "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 1979.32,
-      "quantidade": 4
-    },
-    {
-      "id": 129,
-      "data": "2026-11-24",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1488.3000000000002,
+      "valor": 1092.8,
       "quantidade": 5
     },
     {
-      "id": 103,
+      "id": 101,
+      "data": "2026-11-24",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 62.14,
+      "quantidade": 2
+    },
+    {
+      "id": 62,
       "data": "2026-11-24",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 1011.6600000000001,
+      "valor": 474.36,
       "quantidade": 3
-    },
-    {
-      "id": 99,
-      "data": "2026-11-24",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 1978.84,
-      "quantidade": 4
-    },
-    {
-      "id": 79,
-      "data": "2026-11-24",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 603.5699999999999,
-      "quantidade": 3
-    },
-    {
-      "id": 50,
-      "data": "2026-11-24",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1287.21,
-      "quantidade": 3
-    },
-    {
-      "id": 27,
-      "data": "2026-11-24",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 113.15,
-      "quantidade": 1
-    },
-    {
-      "id": 9,
-      "data": "2026-11-24",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1169.36,
-      "quantidade": 4
-    },
-    {
-      "id": 171,
-      "data": "2026-11-23",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 872.74,
-      "quantidade": 2
-    },
-    {
-      "id": 168,
-      "data": "2026-11-23",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 396.68,
-      "quantidade": 4
-    },
-    {
-      "id": 157,
-      "data": "2026-11-23",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 526.9,
-      "quantidade": 2
-    },
-    {
-      "id": 29,
-      "data": "2026-11-23",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 1205.94,
-      "quantidade": 3
-    },
-    {
-      "id": 188,
-      "data": "2026-11-22",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 1797.72,
-      "quantidade": 4
-    },
-    {
-      "id": 143,
-      "data": "2026-11-22",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 883.47,
-      "quantidade": 3
-    },
-    {
-      "id": 117,
-      "data": "2026-11-22",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 405.16,
-      "quantidade": 1
-    },
-    {
-      "id": 18,
-      "data": "2026-11-22",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 252.18,
-      "quantidade": 1
-    },
-    {
-      "id": 165,
-      "data": "2026-11-21",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 937.02,
-      "quantidade": 2
-    },
-    {
-      "id": 138,
-      "data": "2026-11-21",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 440.36,
-      "quantidade": 2
-    },
-    {
-      "id": 110,
-      "data": "2026-11-21",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 473.28,
-      "quantidade": 3
-    },
-    {
-      "id": 56,
-      "data": "2026-11-21",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 1049.12,
-      "quantidade": 4
-    },
-    {
-      "id": 47,
-      "data": "2026-11-21",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 166.81,
-      "quantidade": 1
-    },
-    {
-      "id": 189,
-      "data": "2026-11-20",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 1869.1499999999999,
-      "quantidade": 5
-    },
-    {
-      "id": 153,
-      "data": "2026-11-20",
-      "produto": "Caneta",
-      "categoria": "Papelaria",
-      "valor": 1686.68,
-      "quantidade": 4
-    },
-    {
-      "id": 140,
-      "data": "2026-11-20",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 659.6,
-      "quantidade": 4
-    },
-    {
-      "id": 126,
-      "data": "2026-11-20",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 97.64999999999999,
-      "quantidade": 3
-    },
-    {
-      "id": 114,
-      "data": "2026-11-20",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 348.7,
-      "quantidade": 5
-    },
-    {
-      "id": 57,
-      "data": "2026-11-20",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 142.18,
-      "quantidade": 2
     },
     {
       "id": 37,
-      "data": "2026-11-20",
-      "produto": "Mesa",
+      "data": "2026-11-24",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 220.2,
+      "quantidade": 4
+    },
+    {
+      "id": 184,
+      "data": "2026-11-23",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1040.88,
+      "quantidade": 4
+    },
+    {
+      "id": 172,
+      "data": "2026-11-23",
+      "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 806.04,
+      "valor": 424.44,
+      "quantidade": 4
+    },
+    {
+      "id": 161,
+      "data": "2026-11-23",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 279.93,
+      "quantidade": 3
+    },
+    {
+      "id": 134,
+      "data": "2026-11-23",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 150.75,
+      "quantidade": 1
+    },
+    {
+      "id": 125,
+      "data": "2026-11-23",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 394.24,
+      "quantidade": 4
+    },
+    {
+      "id": 97,
+      "data": "2026-11-23",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 57.98,
       "quantidade": 2
     },
     {
-      "id": 24,
-      "data": "2026-11-20",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 2362.2999999999997,
-      "quantidade": 5
+      "id": 88,
+      "data": "2026-11-23",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 227.0,
+      "quantidade": 2
     },
     {
-      "id": 13,
-      "data": "2026-11-20",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1691.88,
+      "id": 87,
+      "data": "2026-11-23",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 187.44,
       "quantidade": 4
     },
     {
-      "id": 7,
-      "data": "2026-11-20",
+      "id": 8,
+      "data": "2026-11-23",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 1523.44,
-      "quantidade": 4
+      "valor": 197.12,
+      "quantidade": 1
+    },
+    {
+      "id": 6,
+      "data": "2026-11-23",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 52.53,
+      "quantidade": 3
+    },
+    {
+      "id": 2,
+      "data": "2026-11-23",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 405.02,
+      "quantidade": 2
+    },
+    {
+      "id": 192,
+      "data": "2026-11-22",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 647.97,
+      "quantidade": 3
+    },
+    {
+      "id": 112,
+      "data": "2026-11-22",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 384.47,
+      "quantidade": 1
     },
     {
       "id": 195,
-      "data": "2026-11-19",
-      "produto": "Mouse",
+      "data": "2026-11-21",
+      "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 403.12,
-      "quantidade": 1
+      "valor": 75.12,
+      "quantidade": 2
     },
     {
-      "id": 187,
-      "data": "2026-11-19",
-      "produto": "Caderno",
-      "categoria": "Papelaria",
-      "valor": 81.8,
-      "quantidade": 1
-    },
-    {
-      "id": 106,
-      "data": "2026-11-19",
+      "id": 194,
+      "data": "2026-11-21",
       "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 1469.65,
-      "quantidade": 5
-    },
-    {
-      "id": 105,
-      "data": "2026-11-19",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 502.08,
+      "valor": 632.04,
       "quantidade": 4
     },
     {
-      "id": 69,
-      "data": "2026-11-19",
+      "id": 142,
+      "data": "2026-11-21",
       "produto": "Mesa",
       "categoria": "Móveis",
-      "valor": 837.54,
-      "quantidade": 3
-    },
-    {
-      "id": 155,
-      "data": "2026-11-18",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 549.09,
-      "quantidade": 3
-    },
-    {
-      "id": 133,
-      "data": "2026-11-18",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 1040.75,
+      "valor": 1565.0,
       "quantidade": 5
     },
     {
-      "id": 85,
-      "data": "2026-11-18",
+      "id": 116,
+      "data": "2026-11-21",
       "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 220.56,
+      "valor": 403.95000000000005,
+      "quantidade": 5
+    },
+    {
+      "id": 43,
+      "data": "2026-11-21",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 692.9000000000001,
+      "quantidade": 5
+    },
+    {
+      "id": 39,
+      "data": "2026-11-21",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1178.4,
+      "quantidade": 3
+    },
+    {
+      "id": 31,
+      "data": "2026-11-21",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 875.12,
+      "quantidade": 4
+    },
+    {
+      "id": 18,
+      "data": "2026-11-21",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 364.54,
+      "quantidade": 2
+    },
+    {
+      "id": 3,
+      "data": "2026-11-21",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 904.44,
+      "quantidade": 4
+    },
+    {
+      "id": 148,
+      "data": "2026-11-20",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 1290.24,
+      "quantidade": 3
+    },
+    {
+      "id": 63,
+      "data": "2026-11-20",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 105.24,
+      "quantidade": 2
+    },
+    {
+      "id": 47,
+      "data": "2026-11-20",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 1003.28,
+      "quantidade": 4
+    },
+    {
+      "id": 20,
+      "data": "2026-11-20",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 998.48,
+      "quantidade": 4
+    },
+    {
+      "id": 200,
+      "data": "2026-11-19",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 2057.5,
+      "quantidade": 5
+    },
+    {
+      "id": 193,
+      "data": "2026-11-19",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 1445.2,
+      "quantidade": 4
+    },
+    {
+      "id": 154,
+      "data": "2026-11-19",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 659.37,
+      "quantidade": 3
+    },
+    {
+      "id": 150,
+      "data": "2026-11-19",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 142.62,
+      "quantidade": 2
+    },
+    {
+      "id": 119,
+      "data": "2026-11-19",
+      "produto": "Cadeira",
+      "categoria": "Móveis",
+      "valor": 216.99,
+      "quantidade": 1
+    },
+    {
+      "id": 89,
+      "data": "2026-11-19",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 51.78,
+      "quantidade": 1
+    },
+    {
+      "id": 85,
+      "data": "2026-11-19",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 147.4,
       "quantidade": 1
     },
     {
       "id": 73,
-      "data": "2026-11-18",
-      "produto": "Notebook",
-      "categoria": "Eletrônicos",
-      "valor": 1473.3000000000002,
+      "data": "2026-11-19",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 1172.16,
       "quantidade": 3
     },
     {
-      "id": 45,
-      "data": "2026-11-18",
-      "produto": "Cadeira",
-      "categoria": "Móveis",
-      "valor": 461.76,
-      "quantidade": 1
+      "id": 41,
+      "data": "2026-11-19",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 762.84,
+      "quantidade": 3
     },
     {
-      "id": 26,
+      "id": 179,
+      "data": "2026-11-18",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 656.25,
+      "quantidade": 5
+    },
+    {
+      "id": 157,
       "data": "2026-11-18",
       "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 553.35,
-      "quantidade": 5
+      "valor": 1213.0500000000002,
+      "quantidade": 3
     },
     {
-      "id": 6,
+      "id": 140,
       "data": "2026-11-18",
       "produto": "Caderno",
       "categoria": "Papelaria",
-      "valor": 2328.5499999999997,
-      "quantidade": 5
-    },
-    {
-      "id": 142,
-      "data": "2026-11-17",
-      "produto": "Mesa",
-      "categoria": "Móveis",
-      "valor": 426.9,
+      "valor": 950.1,
       "quantidade": 2
     },
     {
-      "id": 137,
-      "data": "2026-11-17",
-      "produto": "Mouse",
-      "categoria": "Eletrônicos",
-      "valor": 563.85,
-      "quantidade": 5
-    },
-    {
-      "id": 94,
-      "data": "2026-11-17",
+      "id": 105,
+      "data": "2026-11-18",
       "produto": "Cadeira",
       "categoria": "Móveis",
-      "valor": 409.97,
+      "valor": 235.59,
+      "quantidade": 3
+    },
+    {
+      "id": 100,
+      "data": "2026-11-18",
+      "produto": "Caderno",
+      "categoria": "Papelaria",
+      "valor": 502.6,
+      "quantidade": 4
+    },
+    {
+      "id": 83,
+      "data": "2026-11-18",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1042.96,
+      "quantidade": 4
+    },
+    {
+      "id": 75,
+      "data": "2026-11-18",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 169.38,
       "quantidade": 1
     },
     {
-      "id": 80,
-      "data": "2026-11-17",
-      "produto": "Caderno",
+      "id": 61,
+      "data": "2026-11-18",
+      "produto": "Caneta",
       "categoria": "Papelaria",
-      "valor": 947.98,
+      "valor": 171.34,
+      "quantidade": 2
+    },
+    {
+      "id": 49,
+      "data": "2026-11-18",
+      "produto": "Notebook",
+      "categoria": "Eletrônicos",
+      "valor": 1979.1,
+      "quantidade": 5
+    },
+    {
+      "id": 44,
+      "data": "2026-11-18",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 351.12,
+      "quantidade": 2
+    },
+    {
+      "id": 24,
+      "data": "2026-11-18",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 670.66,
+      "quantidade": 2
+    },
+    {
+      "id": 183,
+      "data": "2026-11-17",
+      "produto": "Mouse",
+      "categoria": "Eletrônicos",
+      "valor": 1400.9,
+      "quantidade": 5
+    },
+    {
+      "id": 70,
+      "data": "2026-11-17",
+      "produto": "Mesa",
+      "categoria": "Móveis",
+      "valor": 443.54,
       "quantidade": 2
     },
     {
       "id": 52,
       "data": "2026-11-17",
-      "produto": "Mouse",
+      "produto": "Notebook",
       "categoria": "Eletrônicos",
-      "valor": 505.12,
-      "quantidade": 2
+      "valor": 223.72,
+      "quantidade": 4
+    },
+    {
+      "id": 22,
+      "data": "2026-11-17",
+      "produto": "Caneta",
+      "categoria": "Papelaria",
+      "valor": 343.07,
+      "quantidade": 1
     }
   ]
 }
